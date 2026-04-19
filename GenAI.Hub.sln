@@ -1,0 +1,46 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.12.35527.113
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GenAI.Hub.Abstractions", "GenAI.Hub.Abstractions\GenAI.Hub.Abstractions.csproj", "{B98902ED-4921-4070-9594-11371DFD49D0}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GenAI.Hub.Providers", "GenAI.Hub.Providers\GenAI.Hub.Providers.csproj", "{CF4EFA30-3967-4C0D-A958-B4255A028221}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GenAI.Hub.Client", "GenAI.Hub.Client\GenAI.Hub.Client.csproj", "{5B8D0C9F-CFC9-4AA3-ACD1-CF00DC0BB0EB}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GenAI.Hub.Orchestrator", "GenAI.Hub.Orchestrator\GenAI.Hub.Orchestrator.csproj", "{460B62CD-880F-4F5F-8B04-5895F949AC17}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GenAI.Hub.AppServices", "GenAI.Hub.AppServices\GenAI.Hub.AppServices.csproj", "{D8BA0A89-2826-4F7F-AEB9-73CB423D9ED9}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B98902ED-4921-4070-9594-11371DFD49D0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B98902ED-4921-4070-9594-11371DFD49D0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B98902ED-4921-4070-9594-11371DFD49D0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B98902ED-4921-4070-9594-11371DFD49D0}.Release|Any CPU.Build.0 = Release|Any CPU
+		{CF4EFA30-3967-4C0D-A958-B4255A028221}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CF4EFA30-3967-4C0D-A958-B4255A028221}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CF4EFA30-3967-4C0D-A958-B4255A028221}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CF4EFA30-3967-4C0D-A958-B4255A028221}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5B8D0C9F-CFC9-4AA3-ACD1-CF00DC0BB0EB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5B8D0C9F-CFC9-4AA3-ACD1-CF00DC0BB0EB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5B8D0C9F-CFC9-4AA3-ACD1-CF00DC0BB0EB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5B8D0C9F-CFC9-4AA3-ACD1-CF00DC0BB0EB}.Release|Any CPU.Build.0 = Release|Any CPU
+		{460B62CD-880F-4F5F-8B04-5895F949AC17}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{460B62CD-880F-4F5F-8B04-5895F949AC17}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{460B62CD-880F-4F5F-8B04-5895F949AC17}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{460B62CD-880F-4F5F-8B04-5895F949AC17}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D8BA0A89-2826-4F7F-AEB9-73CB423D9ED9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D8BA0A89-2826-4F7F-AEB9-73CB423D9ED9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D8BA0A89-2826-4F7F-AEB9-73CB423D9ED9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D8BA0A89-2826-4F7F-AEB9-73CB423D9ED9}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
